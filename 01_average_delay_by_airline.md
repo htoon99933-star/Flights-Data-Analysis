@@ -1,6 +1,6 @@
 # 📊 1. Average Arrival Delay by Airline
 
-![Average Arrival Delay by Airline](average_delay_by_airline.png)
+![Average Arrival Delay by Airline](docs/average_delay_by_airline.png)
 
 > [!IMPORTANT]
 > **🔍 Key Insights & Chart Analysis**

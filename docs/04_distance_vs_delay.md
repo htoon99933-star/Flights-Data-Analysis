@@ -1,6 +1,6 @@
 # 🛫 4. Distance vs Arrival Delay
 
-![Distance vs Arrival Delay](../visualizations/distance_vs_delay.png)
+![Distance vs Arrival Delay](distance_vs_delay.png)
 
 > [!WARNING]
 > **🔍 Key Insights & Chart Analysis**

@@ -1,6 +1,6 @@
 # 📈 2. Number of Flights per Month
 
-![Number of Flights per Month](flights_per_month.png)
+![Number of Flights per Month](docs/flights_per_month.png)
 
 > [!TIP]
 > **🔍 Key Insights & Chart Analysis**

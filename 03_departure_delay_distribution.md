@@ -1,6 +1,6 @@
 # 📉 3. Distribution of Departure Delays
 
-![Distribution of Departure Delays](departure_delay_distribution.png)
+![Distribution of Departure Delays](docs/departure_delay_distribution.png)
 
 > [!NOTE]
 > **🔍 Key Insights & Chart Analysis**
